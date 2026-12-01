@@ -22,11 +22,11 @@ eframe = "0.37.0"
 egui = "0.37.0"
 env_logger = "0.11.11"
 log = "0.4.35"
-notify = "8.2.1"
+notify = "9.0.0"
 parking_lot = "0.13.0"
 rand = "0.10.3"
 rfd = "0.18.0"
-rusqlite = { version = "0.41.1", features = ["bundled"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }
 serde = { version = "1.0.229", features = ["derive"] }
 serde_json = "1.0.154"
 sysinfo = "0.40.1"
@@ -36,7 +36,7 @@ walkdir = "2.5.0"
 [target."cfg(windows)".dependencies]
 ferrisetw = "1.2.0"
 tauri-winrt-notification = "0.8.1"
-tray-icon = "0.26.1"
+tray-icon = "0.27.0"
 windows = { version = "0.62.2", features = ["Win32_Foundation", "Win32_System_Threading", "Win32_Security", "Win32_Security_WinTrust", "Win32_Storage_FileSystem", "Win32_UI_WindowsAndMessaging", "Win32_System_ProcessStatus", "Win32_UI_Shell", "Win32_Security_Cryptography"] }
 winreg = "0.56.0"
 
